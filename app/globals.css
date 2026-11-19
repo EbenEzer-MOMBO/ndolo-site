@@ -1,0 +1,15 @@
+@import "./site.css";
+
+body {
+  margin: 0;
+  background: #fff5ee;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 104px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
