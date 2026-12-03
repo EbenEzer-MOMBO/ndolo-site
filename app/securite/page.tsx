@@ -759,7 +759,7 @@ export default function SecuritePage() {
               }}
             >
               <Icon name="envelope" size={22} />
-              Une urgence ? Écris-nous : [E-MAIL SUPPORT]
+              Une urgence ? Écris-nous : support@ndolo.online
             </span>
           </div>
         </div>

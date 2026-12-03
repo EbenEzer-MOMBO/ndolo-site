@@ -85,7 +85,7 @@ export function SiteFooter() {
             <Link className="flink" href="/#aide">
               Questions fréquentes
             </Link>
-            <a className="flink" href="#">
+            <a className="flink" href="mailto:support@ndolo.online">
               Nous contacter
             </a>
             <a className="flink" href="#">
@@ -104,9 +104,9 @@ export function SiteFooter() {
             >
               Légal
             </p>
-            <a className="flink" href="#">
+            <Link className="flink" href="/confidentialite">
               Confidentialité
-            </a>
+            </Link>
             <a className="flink" href="#">
               Conditions d’utilisation
             </a>

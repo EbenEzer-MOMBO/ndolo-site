@@ -13,3 +13,13 @@ html {
     scroll-behavior: auto;
   }
 }
+
+/* Textes légaux */
+.legal { max-width: 820px; padding-top: 56px; padding-bottom: 72px; font: 500 16px/26px var(--font-urbanist), sans-serif; overflow-wrap: anywhere; }
+.legal h1 { font-size: 36px; line-height: 44px; margin: 0 0 16px; }
+.legal h2 { font-size: 24px; line-height: 32px; margin: 40px 0 12px; }
+.legal h3 { font-size: 18px; line-height: 26px; margin: 24px 0 8px; }
+.legal ul { padding-left: 22px; }
+.legal-table { overflow-x: auto; }
+.legal table { width: 100%; border-collapse: collapse; overflow-wrap: normal; }
+.legal th, .legal td { border: 1px solid #e8d9cd; padding: 8px 10px; text-align: left; vertical-align: top; }
