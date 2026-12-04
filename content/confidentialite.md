@@ -19,7 +19,7 @@ Ce traitement respecte la loi gabonaise n°001/2011 relative à la protection de
 
 ### Profil
 - nom affiché, nom d'utilisateur, date de naissance, genre ;
-- genres que tu recherches et tranche d'âge recherchée ;
+- genre des profils qui te sont proposés (déduit de ton genre : le genre opposé) et tranche d'âge recherchée ;
 - photos, biographie, taille, métier, études, entreprise, école, centres d'intérêt, langues ;
 - type de relation recherchée ;
 - numéro de téléphone, si tu le renseignes.
@@ -55,14 +55,14 @@ En mode « Explorer sans compte », nous ne créons aucun profil et ne collecton
 
 ## 3. Données sensibles
 
-Ton genre et les genres que tu recherches peuvent révéler ton **orientation sexuelle**. La loi protège particulièrement ce type de donnée, et dans certains pays l'orientation sexuelle peut t'exposer à des risques.
+Ndolo te propose les profils du genre opposé au tien. Ton genre, associé à ce fonctionnement, peut révéler ton **orientation sexuelle**. La loi protège particulièrement ce type de donnée, et dans certains pays l'orientation sexuelle peut t'exposer à des risques.
 
 C'est pourquoi :
 
 - nous ne traitons ces données qu'avec ton **consentement explicite**, donné lors de la création du profil ;
-- les genres que tu recherches et ton type de relation **ne sont jamais affichés** aux autres utilisateurs ;
+- le genre des profils qui te sont proposés et ton type de relation **ne sont jamais affichés** aux autres utilisateurs ;
 - ils servent uniquement à te proposer des profils compatibles ;
-- tu peux les modifier ou retirer ton consentement à tout moment, en supprimant ton compte.
+- tu peux modifier ton type de relation à tout moment, et retirer ton consentement en supprimant ton compte.
 
 La **pièce d'identité** et le **selfie** de vérification ne sont vus que par l'équipe de modération. Ils ne sont jamais montrés aux autres utilisateurs.
 
@@ -71,7 +71,7 @@ La **pièce d'identité** et le **selfie** de vérification ne sont vus que par 
 | Finalité | Données | Base légale |
 |---|---|---|
 | Créer et gérer ton compte | Compte, profil | Exécution du contrat (CGU) |
-| Te proposer des profils compatibles et proches | Profil, genres recherchés, localisation | Exécution du contrat et consentement (données sensibles, position) |
+| Te proposer des profils compatibles et proches | Profil, genre des profils proposés, localisation | Exécution du contrat et consentement (données sensibles, position) |
 | Permettre les likes, matchs et messages | Activité | Exécution du contrat |
 | Vérifier ton profil | Selfie, pièce d'identité, téléphone | Consentement |
 | Traiter tes paiements | Paiement | Exécution du contrat et obligations comptables |
@@ -87,7 +87,7 @@ Nous ne vendons pas tes données. Nous ne les utilisons pas pour de la publicit�
 
 **Visible** : nom affiché, nom d'utilisateur, âge (masquable), photos, biographie, ville, distance approximative (masquable), centres d'intérêt, métier, taille, niveau d'abonnement, badge « vérifié ».
 
-**Jamais visible** : adresse e-mail, téléphone, date de naissance exacte, position GPS précise, genres recherchés, type de relation, pièce d'identité, données de paiement.
+**Jamais visible** : adresse e-mail, téléphone, date de naissance exacte, position GPS précise, genre des profils proposés, type de relation, pièce d'identité, données de paiement.
 
 Tu peux aussi te masquer de la carte, et activer le mode incognito avec certaines offres.
 
