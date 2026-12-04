@@ -107,6 +107,9 @@ export function SiteFooter() {
             <Link className="flink" href="/confidentialite">
               Confidentialité
             </Link>
+            <Link className="flink" href="/securite-enfants">
+              Sécurité des enfants
+            </Link>
             <a className="flink" href="#">
               Conditions d’utilisation
             </a>
