@@ -2281,27 +2281,27 @@ export default function HomePage() {
                 Ton ndolo ne va pas se swiper tout seul.
               </h2>
               <p style={{ margin: "0", font: "600 20px/28px Urbanist, sans-serif", color: "#FFFFFF" }}>
-                Télécharge l’app, crée ton profil, et vois ce qui se passe.
+                L’app arrive bientôt. Reste dans les parages.
               </p>
               <div className="center-m stack-m" style={{ display: "flex", flexWrap: "wrap", gap: "14px" }}>
-                <a className="btn btn-light" href="#telecharger" style={{ gap: "12px", padding: "0 26px" }}>
+                <span className="btn btn-light" aria-disabled="true" style={{ gap: "12px", padding: "0 26px", cursor: "default", opacity: 0.8 }}>
                   <Icon name="apple" size={26} />
                   <span style={{ textAlign: "left", lineHeight: "1.1" }}>
                     <span style={{ display: "block", font: "600 12px/14px Urbanist, sans-serif", opacity: "0.8" }}>
-                      Télécharger sur
+                      Bientôt sur
                     </span>
                     App Store
                   </span>
-                </a>{" "}
-                <a className="btn btn-light" href="#telecharger" style={{ gap: "12px", padding: "0 26px" }}>
+                </span>{" "}
+                <span className="btn btn-light" aria-disabled="true" style={{ gap: "12px", padding: "0 26px", cursor: "default", opacity: 0.8 }}>
                   <Icon name="googlePlay" size={26} />
                   <span style={{ textAlign: "left", lineHeight: "1.1" }}>
                     <span style={{ display: "block", font: "600 12px/14px Urbanist, sans-serif", opacity: "0.8" }}>
-                      Disponible sur
+                      Bientôt sur
                     </span>
                     Google Play
                   </span>
-                </a>
+                </span>
               </div>
             </div>
             <div
@@ -2335,9 +2335,9 @@ export default function HomePage() {
                 }}
               >
                 <Icon name="qrCode" size={56} />
-                [QR CODE]
+                Bientôt
               </div>
-              <span style={{ font: "700 15px/20px Urbanist, sans-serif" }}>Scanne pour télécharger</span>
+              <span style={{ font: "700 15px/20px Urbanist, sans-serif" }}>L’app arrive bientôt</span>
             </div>
           </div>
           <div

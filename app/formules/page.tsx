@@ -872,24 +872,24 @@ export default function FormulesPage() {
               className="stack-m"
               style={{ display: "flex", flexWrap: "wrap", gap: "14px", justifyContent: "center" }}
             >
-              <a className="btn btn-light" href="#telecharger" style={{ gap: "12px", padding: "0 26px" }}>
+              <span className="btn btn-light" aria-disabled="true" style={{ gap: "12px", padding: "0 26px", cursor: "default", opacity: 0.8 }}>
                 <Icon name="apple" size={26} />
                 <span style={{ textAlign: "left", lineHeight: "1.1" }}>
                   <span style={{ display: "block", font: "600 12px/14px Urbanist, sans-serif", opacity: "0.8" }}>
-                    Télécharger sur
+                    Bientôt sur
                   </span>
                   App Store
                 </span>
-              </a>{" "}
-              <a className="btn btn-light" href="#telecharger" style={{ gap: "12px", padding: "0 26px" }}>
+              </span>{" "}
+              <span className="btn btn-light" aria-disabled="true" style={{ gap: "12px", padding: "0 26px", cursor: "default", opacity: 0.8 }}>
                 <Icon name="googlePlay" size={26} />
                 <span style={{ textAlign: "left", lineHeight: "1.1" }}>
                   <span style={{ display: "block", font: "600 12px/14px Urbanist, sans-serif", opacity: "0.8" }}>
-                    Disponible sur
+                    Bientôt sur
                   </span>
                   Google Play
                 </span>
-              </a>
+              </span>
             </div>
           </div>
         </section>

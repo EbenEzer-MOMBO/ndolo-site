@@ -746,9 +746,9 @@ export default function SecuritePage() {
             </article>
           </div>
           <div className="rv stack-m" style={{ display: "flex", flexWrap: "wrap", gap: "14px", alignItems: "center" }}>
-            <a className="btn btn-light" href="#">
+            <Link className="btn btn-light" href="/regles-communaute">
               Lire les règles de la communauté <Icon name="arrowRight" size={20} />
-            </a>{" "}
+            </Link>{" "}
             <span
               style={{
                 font: "500 16px/24px Urbanist, sans-serif",

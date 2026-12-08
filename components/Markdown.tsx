@@ -1,8 +1,27 @@
 import type { ReactNode } from "react";
 
 /** Rendu du sous-ensemble Markdown des textes légaux : titres, paragraphes, listes, tableaux, gras. */
+function bold(text: string, key: string): ReactNode[] {
+  return text.split("**").map((part, i) => (i % 2 ? <strong key={`${key}${i}`}>{part}</strong> : part));
+}
+
+/** Gras (**x**) et liens ([texte](/chemin)). */
 function inline(text: string): ReactNode[] {
-  return text.split("**").map((part, i) => (i % 2 ? <strong key={i}>{part}</strong> : part));
+  const out: ReactNode[] = [];
+  const re = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(text))) {
+    out.push(...bold(text.slice(last, m.index), `t${last}`));
+    out.push(
+      <a key={`a${m.index}`} href={m[2]}>
+        {bold(m[1], `l${m.index}`)}
+      </a>,
+    );
+    last = m.index + m[0].length;
+  }
+  out.push(...bold(text.slice(last), `t${last}`));
+  return out;
 }
 
 const cells = (row: string) =>
@@ -53,6 +72,15 @@ export function Markdown({ source }: { source: string }) {
             <li key={j}>{inline(l.replace(/^- /, ""))}</li>
           ))}
         </ul>
+      );
+    }
+    if (/^\d+\.\s/.test(lines[0] ?? "")) {
+      return (
+        <ol key={i}>
+          {lines.map((l, j) => (
+            <li key={j}>{inline(l.replace(/^\d+\.\s/, ""))}</li>
+          ))}
+        </ol>
       );
     }
     return lines.length ? <p key={i}>{inline(lines.join(" "))}</p> : null;

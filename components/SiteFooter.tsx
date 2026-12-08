@@ -31,17 +31,14 @@ export function SiteFooter() {
               Des rencontres chaleureuses, directes, solaires. Partout dans le monde.
             </p>
             <div style={{ display: "flex", gap: "10px" }}>
-              <a className="soc" href="#" aria-label="Instagram">
-                <Icon name="instagram" size={22} />
-              </a>
-              <a className="soc" href="#" aria-label="TikTok">
-                <Icon name="tiktok" size={22} />
-              </a>
-              <a className="soc" href="#" aria-label="Facebook">
+              <a
+                className="soc"
+                href="https://www.facebook.com/profile.php?id=61597047972745"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
                 <Icon name="facebook" size={22} />
-              </a>
-              <a className="soc" href="#" aria-label="X">
-                <Icon name="xLogo" size={22} />
               </a>
             </div>
           </div>
@@ -88,9 +85,9 @@ export function SiteFooter() {
             <a className="flink" href="mailto:support@ndolo.online">
               Nous contacter
             </a>
-            <a className="flink" href="#">
+            <Link className="flink" href="/regles-communaute">
               Règles de la communauté
-            </a>
+            </Link>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "4px" }}>
             <p
@@ -110,12 +107,12 @@ export function SiteFooter() {
             <Link className="flink" href="/securite-enfants">
               Sécurité des enfants
             </Link>
-            <a className="flink" href="#">
+            <Link className="flink" href="/conditions-utilisation">
               Conditions d’utilisation
-            </a>
-            <a className="flink" href="#">
+            </Link>
+            <Link className="flink" href="/cookies">
               Cookies
-            </a>
+            </Link>
           </div>
         </div>
         <div
